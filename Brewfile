@@ -1,0 +1,6 @@
+brew "python@3.13"
+brew "uv"
+brew "rust"
+brew "ngspice"
+brew "jq"
+cask "kicad"
